@@ -1,5 +1,5 @@
 {
-  "name": "smart-house",
+  "name": "hw-42-typescript",
   "version": "1.0.0",
   "main": "index.js",
   "type": "module",
@@ -9,15 +9,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MashaKarri/smart-house.git"
+    "url": "git+https://github.com/iwan20131202/HW-42-TypeScript.git"
   },
-  "author": "Mariya Dovgalyuk",
+  "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/MashaKarri/smart-house/issues"
+    "url": "https://github.com"
   },
-  "homepage": "https://github.com/MashaKarri/smart-house#readme",
+  "homepage": "https://iwan20131202.github.io/HW-42-TypeScript/",
   "devDependencies": {
-    "typescript": "^7.0.2"
+    "typescript": "^5.7.2"
   }
 }
