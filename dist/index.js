@@ -15,6 +15,8 @@ class House {
         else {
             console.log("Двері зачинені");
         }
+
+        
     }
 }
 class MyHouse extends House {
